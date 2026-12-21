@@ -1,0 +1,1238 @@
+[
+  {
+    "n": 1,
+    "path": "/node/1",
+    "title": "Reglementarea activității pro bono în România",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Avocatura pro bono în România",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "UNBR, Decizia nr. 250 din 28 septembrie 2017 de a amâna intrarea în vigoare a prevederilor art. 4-8 a hotărârii de mai jos.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "UNBR, Hotărârea nr. 272 din 26 august 2017 adoptă tabloul onorariilor minimale, ”reglementare cu caracter de recomandare”. În consecință, prin această hotărâre avocații nu pot oferi asistență juridică pro bono și nerespectarea onorariilor minimale atrage sancțiunea disciplinară.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "UNBR, Norma metodologică nr. 1/2016, privind procedura aplicării prevederilor art. 71 alin. (2) din Legea nr. 51/1995. Norma prevede obligativitatea înaintării de către avocatul care dorește să acorde asistență juridică cu titlu gratuit, a unei cereri de acordare a asistenței juridice către Decanul Baroului, pentru fiecare caz în parte, urmând ca aceasta să fie aprobată de către Decan înainte ca asistența juridică să poată fi acordată. Aprobarea cererilor de către Decanul Baroului este discreționară, acesta fiind ținut să ia în considerare posibilitățile materiale ale solicitantului în numele căruia este făcută cererea.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Această reglementare are ca efect limitarea accesului la justiție și îngreunarea acordării de asistență juridică pro bono, din mi multe motive ce includ așteptare îndelungată, dificultăți de interpretare și implementare a acestei norme, care se vor răsfrânge asupra celor mai vulnerabili, o practică neomogenă pe teritoriul țării.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Legea nr. 51/1995 menționează că profesia avocatului este liberă și independentă și subliniază rolul avocatului în apărarea drepturilor omului, stipulând că avocatul promovează și apără drepturile și libertățile omului (art. 2, alin. 2) și că în exercitarea dreptului de apărare avocatul are dreptul și obligația de a stărui pentru realizarea liberului acces la justiție și pentru un proces echitabil (art. 2, alin. 5).",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Codul deontologic al avocaților din Uniunea Europeană consideră că avocatul are inclusiv îndatoriri față de public, întrucât profesia liberală și independentă a avocatului este un mijloc esențial de apărare a drepturilor omului în fața Statului și a altor puteri din societate.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Constițuția României prin articolul 21 garantează că accesul la justiție este un drept fundamental. Deși accesul la justiție nu este un drept absolut, restricțiile impuse acestui drept nu trebuie să cauzeze, în practică, imposibilitatea exercitării lui. În același timp accesul la justiție este un instrument pentru realizarea altor drepturi garantate prin lege.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 2,
+    "path": "/proiecte/centru-pro-bono",
+    "title": "Centru Pro Bono pentru Drepturile Omului",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Nevoia de servicii ale avocaților în slujba celor mai vulnerabili, dar și pentru un nivel al apărării drepturilor fundamentale specific democrațiilor, se manifestă în primul rând în zona drepturilor omului, unde este nevoie atât de reprezentare juridică, cât și de o anumită înțelegere a problemelor specifice acestei arii de drept și de o specializare a avocatului în acest sens.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "ARDOM își propune să să fie un far de excelență în acest sector juridic, promovând o cultură a incluziunii, respectului și egalității pentru toți. Prin proiectul LUPTAM PRO BONO PENTRU DREPTURILE PERSOANELOR VULNERABILE, venim în întâmpinarea acestei nevoi, oferind servicii juridice pro bono cu sprijinul rețelei noastre de avocați din municipiul București. Proiectul vizează grupuri țintă de beneficiari:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Adolescenți și tineri din medii vulnerabile;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Emigranți, imigranți și resortisanți;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Copii aflați în dificultate și familiile lor, copii în risc de abandon școlar sau care au abandonat școala, copii victime ale violenței (fizice, sexuale, emoționale), copii cu părinți plecați la muncă în străinătate, tineri care părăsesc sistemul de protecție, copii cu probleme de sănătate mintală, copii din familii defavorizate socio-economic, copiii străzii;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Victime ale traficului de persoane;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Victime ale violenței de gen;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Persoane vârstnice abandonate și aflate în situații de risc;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Deținuți;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Romi, romi săraci/excluși;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Persoane fără adăpost, persoane fără adăpost care și-au pierdut actele de identitate;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Părinți/însoțitori ai copiilor și tinerilor cu dizabilități;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Persoane cu venituri scăzute și nivel educațional redus;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Persoane beneficiare ale serviciilor de sănătate sexuală și de reproducere, discriminate pe orice criterii;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Grupuri vulnerabile din cadrul migraților;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Persoane cu dizabilități, persoane adulte cu dizabilități intelectuale și probleme de sănătate mintală și familiile acestora;",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "În România, munca juridică pro bono este puțin răspândită și deseori neînțeleasă. Unul dintre motive este lipsa unei tradiții în acest sens, spre deosebire de alte state. La ARDOM, sprijinim dezvoltarea acestei practici, cu atât mai mult cu cat un semnal de alarmă a fost dat și de UNBR, care, prin Hotărârea Consiliului UNBR nr. 414/08.12.2018, încurajează avocații să facă demersuri în acest sens.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Problemele sesizate în cadrul grupurilor vulnerabile sunt deosebit de numeroase, practica pro bono putând constitui un imens pas înainte pentru rezolvarea problemelor cum ar fi:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "încălcarea confidențialității,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "accesul la servicii medicale și sociale,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "cazuri de calomnie și insultă,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "încredințarea copiilor în caz de divorț,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "reprezentarea în instanță pentru stabilirea unei măsuri de protecție,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "cazurile de trafic,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "relațiile contractuale ale persoanelor cu dizabilități cu patronatul,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "obținerea unui spațiu locativ (locuințe sociale) adecvat numărului de membri ai familiei,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "intrarea în legalitate cu privire la spațiul locativ deținut,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "asistență pentru persoane cu dizabilități care au nevoie de reprezentare în proceduri civile,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "asistență pentru persoane cu dizabilități mintale pe care familia vrea să le excludă de la moștenire,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "situații de hărțuire la locul de muncă,",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "nevoia de sprijin în relația cu autoritățile.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Prin activitățile de lobby și advocacy, rețeaua noastră își propune:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Promovarea Convențiilor/documentelor internaționale cu privire la drepturile persoanelor cu dizabilități;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Propuneri și acțiuni în sensul îmbunătățirii legislației existente;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Sensibilizarea opiniei publice privind drepturile persoanelor cu dizabilități și necesitățile prestatorilor de servicii pentru respectarea acestor drepturi;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Acționarea pentru creșterea implicării comunității în activitățile pentru bunăstarea și protecția drepturilor persoanelor cu dizabilități;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Organizarea de campanii de lobby și advocacy, precum și alte acțiuni;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Monitorizarea și evaluarea autorităților centrale și locale privind respectarea drepturilor și implementarea de servicii pentru persoane cu dizabilități / prestatori de servicii pentru persoane cu dizabilități;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Acționarea în instanță a persoanelor fizice și juridice care încalcă drepturile persoanelor cu dizabilități;",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Până în momentul de față, ONG-ul nostru a ajutat un număr total de 164 de beneficiari, fiind acordate un total de 562 de ore de servicii juridice, 117 ore de servicii psihologice și 252 ore de asistență socială. Acest rezultat, dar și multe altele, au fost posibile cu sprijinul financiar acordat de ACF (Active citizens fund), timp de 10 luni, în perioada decembrie 2020-octombrie 2021. Activitatea noastră continuă prin suport financiar din surse proprii.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Suntem alături de oameni, pentru o societate mai transparentă și mai onestă! E dreptul tuturor ca dreptul să fie în slujba normalității, a egalității, a non-discriminării!",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 3,
+    "path": "/despre",
+    "title": "Cine suntem",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Asociatia pentru Respectarea Drepturilor Omului este organizatie independenta, neguvernamentala, fara scop lucrativ sau patrimonial, infiintata in scopul realizarii de activitati umanitare de interes general, adaptate in special persoanelor apartinand unor categorii vulnerabile si care au nevoie de protectie sociala.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Obiectivele noastre sunt:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "apararea drepturilor si libertatilor fundamentale.",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "promovarea egalitatii de sanse si de gen, respectul fata de sine si fata de ceilalti.",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "lupta impotriva abuzurilor, discriminarii, indiferentei",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "desfasurarea unor programe pentru integrarea sociala, pentru impiedicarea abandonului familial, abandonului scolar si al violentei in familie",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "desfasurarea unor campanii permanente de prevenire si combatere a traficului si consumului ilicit de stupefiante",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "desfasurarea unor campanii permanente de eradicare a traficului de persoane",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "desfășurarea unor activități proprii de sprijin material și moral pentru categoriile de persoane defavorizate : copii, tineri, bătrâni bolnavi și singuri, mame fără venituri, șomeri",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "consiliere juridica in vederea solutionarii problemelor de natura legala",
+        "lang": "ro"
+      },
+      {
+        "type": "h2",
+        "text": "Misiune",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Misiunea organizatiei este de a contribui la dezvoltarea societatii civile prin conceperea, organizarea si desfasurarea unor activitati, proiecte si programe in scopul imbunatatiri respectarii drepturilor omului si a libertatilor cetatenesti, inclusiv prin crearea de centre sociale și de instruire, sa sprijine si sa responsabilizeze cetatenii in exercitarea drepturilor pe care le au, intervenind pe lângă conducerea Statului, Parlament, Guvern și alte Autorități Publice pentru respectarea principiilor democratice, repararea nedreptăților, stoparea abuzurilor și combaterea discriminării.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Asociatia militeaza pentru apărarea drepturilor și intereselor legitime ale persoanelor vulnerabile, participand la elaborarea și implementarea de proiecte și programe adresate persoanelor dezavantajate și comunităților în dificultate, inclusiv prin desfășurarea de campanii publice de informare, educare și conștientizare. .",
+        "lang": "ro"
+      },
+      {
+        "type": "h2",
+        "text": "Viziune",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Ne dorim o societate ideala in care drepturile omului sa fie respectate. Asociatia pentru Respectarea Drepturilor Omului isi doreste sa fie punte de legatura intre persoanele defavorizate, copii si adultii aflati in dificultate, persoanele cu dizabilitati, persoanele ce provin din medii sarace, afectate de calamitati sau al celor ce provin din randul minoritatilor etnice, religioase si restul societatii. Pentru fiecare in parte.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 4,
+    "path": "/proiecte",
+    "title": "Proiecte",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Derulam programe de consiliere, de indrumare si asistenta a persoanelor aflate in dificultate, parteneriate cu institutii publice specializate care ne pot sustine in demersul nostru si cu parteneri privati care pot finanta proiectele noastre, care pot oferi programe de practica, internship, sau chiar locuri de munca.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 5,
+    "path": "/proiecte/stop-violentei/chestionar-drepturile-omului",
+    "title": "Chestionar despre drepturile omului",
+    "blocks": [],
+    "files": [],
+    "form": "https://forms.office.com/Pages/ResponsePage.aspx?id=eGZY0-13wUaQoABzs0Ufbw2waY72q_dIkEju4pa-gNJUOERHNFhSTVRDMFFLTllGTDIzSUs2Wlg5Ty4u"
+  },
+  {
+    "n": 6,
+    "path": "/proiecte/stop-violentei/chestionar-debut",
+    "title": "Chestionar de debut",
+    "blocks": [],
+    "files": [],
+    "form": "https://forms.office.com/Pages/ResponsePage.aspx?id=eGZY0-13wUaQoABzs0Ufbw2waY72q_dIkEju4pa-gNJUMjk0N1dMSkdUMkkzQUM4MEdJU1pWWkZUWS4u"
+  },
+  {
+    "n": 7,
+    "path": "/proiecte/stop-violentei/chestionar-impact",
+    "title": "Chestionar de impact",
+    "blocks": [],
+    "files": [],
+    "form": "https://forms.office.com/Pages/ResponsePage.aspx?id=eGZY0-13wUaQoABzs0Ufbw2waY72q_dIkEju4pa-gNJUOVJVUUpLV0NZNzBURUxXQzNBVDFCVzhXWi4u"
+  },
+  {
+    "n": 8,
+    "path": "/egalitatea-de-sanse",
+    "title": "Egalitatea de șanse",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Egalitatea de sanse si de gen, tratarea in mod egal, fara bariere, prejudecati sau preferinte domestice",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul a fost încheiat cu succes in perioada 1 martie 2018 – 01 martie 2019; 9 persoane au beneficiat de servicii privind egalitatea de sanse si combaterea formelor de discriminare",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Obiectivele specifice au constat în: introducerea perspectivei de gen în educația formală și non-formală, combaterea stereotipurilor de gen din sistemul de învățământ, încurajarea concilierii vieții de familie cu cea profesională, promovarea perspectivei de gen în viața socială, sensibilizarea mass-mediei cu privire la principiul egalității de șanse, participarea echilibrată a femeilor și bărbaților la toate nivelurile de luare a deciziilor.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul s-a realizat in colaborare cu D.G.A.S.P.C. Sector 2, avand ca obiect colaborarea părților în vederea promovării și protejării drepturilor și/ sau intereselor tuturor persoanelor aflate în dificultate.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 9,
+    "path": "/fara-violenta",
+    "title": "Fără violență",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Fara violenta: informarea elevilor si tinerilor in ceea ce priveste violenta si constientizarea de catre acestia a implicatiilor acestui fenomen",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul se deruleaza in colaborare cu Scoala Gimnaziala pentru Deficienti de Vedere incepand cu data de 05.07.2019 pentru o perioada de 1 an. Proiectul vizeazã dezvoltarea unor structuri și mecanisme de informare, formare, monitorizare și comunicare, în domeniul prevenirii și combaterii fenomenelor de violențã în randul elevilor si tinerilor, în vederea dezvoltãrii capacitãții instituționale a diferitelor structuri cu rol în domeniu și a competențelor resurselor umane implicate în educație precum si sustinerea de seminarii prin care tinerii sa fie informati in ceea ce priveste violenta si constientizarea de catre acestia a implicatiilor acestui fenomen .",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Obiectivele specifice ale proiectului sunt:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "dezvoltarea unui sistem performant de monitorizare a fenomenului violenței în școli;",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "implementarea unor activitãți de conștientizare a problematicii violenței.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 10,
+    "path": "/combatere-violenta-domestica",
+    "title": "Combaterea violenței domestice",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Proiectul a fost încheiat cu succes in perioada 1 martie 2019 – 01 martie 2020; 11 persoane au beneficiat de consultanță juridică gratuită si reprezentare in instanta in litigiile privind combaterea violentei in familie. Prestarea serviciilor de consultanță juridică/consiliere a fost realizată de experții avocați în cadrul întâlnirilor organizate în centrele DGASPC Sector 2 Bucuresti cu sprijinul DGASPC, dar si in centrul de asistenta juridica gratuita al avocatilor din Tribunalul Bucuresti.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Obiectivul programului a fost prevenirea și combaterea oricăror forme de violență (fizică, sexuală și psihologică) care au loc în public sau în privat împotriva femeilor, copiilor, si a tinerilor, precum și protejarea victimelor și a grupurilor expuse riscurilor.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul s-a realizat in colaborare cu D.G.A.S.P.C. Sector 2, avand ca obiect colaborarea părților în vederea promovării și protejării drepturilor și/ sau intereselor tuturor persoanelor aflate în dificultate prin acordarea de servicii juridice (consultanță juridică, reprezentare în fața instanțelor de judecată, etc.).",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 11,
+    "path": "/ucraina",
+    "title": "Sprijin pentru Ucraina",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "Oare câstigă cineva din acest razboi?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "E dificil să înțelegi tragedia care se petrece zilele acestea în Ucraina din fața televizorului. Dacă nu poți ajuta în vreun fel, ai bunăvoința să păstrezi un moment de liniște pentru nefericirea unor oameni nevinovați și dă mai departe mesajul nostru.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Dacă sunteți psihologi, teologi, asistenți sociali, consilieri, psihoterapeuți in formare, dacă sunteți vorbitori de limbă ucraineană, engleză sau rusa",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "te invitam sa faci parte dintr-un program de voluntariat pentru susținerea refugiaților.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Se va organiza cu persoanele care fac parte din acest program, un webinar gratuit în care se vor preda tehnici de intervenție specifică și strategii de comunicare cu mamele și copiii, victime ale acestei situații.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Înscrie-te in programul de voluntariat pentru susținerea lor emoționala, psihică și fizică.",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 12,
+    "path": "/ucraina/intrebari-si-raspunsuri",
+    "title": "Întrebări și răspunsuri pentru refugiați",
+    "blocks": [
+      {
+        "type": "h2",
+        "text": "ЗАПИТАННЯ ТА ВІДПОВІДІ ДЛЯ УКРАЇНСЬКИХ БІЖЕНЦІВ В РУМУНІЇ",
+        "lang": "uk"
+      },
+      {
+        "type": "h2",
+        "text": "ÎNTREBĂRI ȘI RĂSPUNSURI PENTRU REFUGIAȚII UCRAINENI AFLAȚI ÎN ROMÂNIA",
+        "lang": "ro"
+      },
+      {
+        "type": "h2",
+        "text": "QUESTIONS AND ANSWERS FOR UKRAINIAN REFUGEES IN ROMANIA",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Мій паспорт закінчився / у мене немає паспорта. Як мені потрапити до Румунії?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Pașaportul meu este expirat/ nu am pașaport. Cum pot intra în România?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "My passport is expired / I do not have a passport. How can I enter Romania?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Він може бути введений на основі будь-якого ідентифікатора – CI, ID, свідоцтва про народження, термін дії паспорта або документ, який не може бути оформленим, для шукачів притулку. Згодом заяву про надання притулку можна відкликати.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Se poate intra pe baza oricărui act de identitate – CI, ID, certificat de naștere, chiar și pașaport expirat ori fără niciun document, pentru solicitanții de azil. Cererea de azil poate fi ulterior retrasă.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "You may enter on the basis of any ID, birth certificate, even expired passport or no document, for asylum seekers. The application for asylum may subsequently be revoked.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи є діти, які приїхали лише з одним батьком, отриманим у Румунії?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Copiii care vin însoțiți de un singur părinte sunt primiți in România?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Are children who come with only one parent received in Romania?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Yes.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "А як щодо тих, кого супроводжують тільки дідусі/інші родичі?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Dar cei însoțiți doar de bunici/ alte rude?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "What about those who are accompanied only by grandparents/ other relatives?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Ідеал — показати сім'ю, заочно якої діти їх вважатимуть самотніми.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Ideal este să se facă dovada rudeniei, în lipsă de care copiii vor fi considerați singuri.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "The ideal is to prove the family connections, in absence of which children will be considered as coming alone.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можна пізніше виїхати з Румунії, якщо у мене немає паспорта – я або мої діти?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Este posibil să părăsesc ulterior Romania dacă nu am pașaport – eu sau copiii mei?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Is it possible to leave Romania later if I do not have a passport – me or my children?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "На даний час необхідний був би міжнародний паспорт. Однак, з гуманітарних міркувань, Болгарія також приймає документи про особу (КІ, свідоцтво про народження) для доступу до землі - автомобіля, автобуса, поїзда. Після виходу в сусідню країну, подорожі знаходяться під загрозою пасажирів, поки не будуть досягнуті нові правила.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Угорщина не приймає біженців без паспортів починаючи. У літаку не отримують пасажирів без паспорта — принаймні на даний момент.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Actualmente, ar fi necesar un pasaport international. Cu toate acestea, din motive umanitare, Bulgaria acceptă și actele de identitate (CI, certificat de naștere) pentru accesul pe cale terestră – mașină, autocar, tren. După accesul în țara vecină, deplasarea se face pe riscul pasagerilor, până la noi reglementări. Ungaria nu acceptă refugiați fără pașapoarte. În avion nu se primesc pasageri fără pașaport – cel puțin momentan.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "At the present, an international passport would be necessary. However, for humanitarian reasons, Bulgaria also accepts identity documents (CI, birth certificate) for access by land - by car, bus, train. After coming into the neighboring country, travel is done on the risk of the passengers, until new regulations are reached. Hungary does not accept refugees without passports. No passengers are received in the plane without a passport – at least for the moment.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можуть діти без паспорта в’їхати до Румунії?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Copiii fără pașaport pot intra în România?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can children without a passport enter Romania?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК, але документи, що підтверджують особу, обов'язкові для заповнення, і вони будуть висвітлені центрами біженців.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA, însă este necesar un act de identitate, urmând ca ei să fie luați în evidență de centrele de refugiați.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES, but identity documents are required, and they will be taken care by refugee centers.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Яка ситуація з дітьми-одинаками?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Care este situația copiilor singuri?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "What is the situation of single children?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Вони будуть розміщені в центрах біженців і розміщені в опіці влади навчання. (Інформація має бути завершена, правила ще немає.)",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Aceștia vor fi plasați în centrele de refugiați și dați in grija unei autoritãți tutelare. (Informațiile necesitã completãri, încã nu sunt norme în acest sens.).",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "They will be placed in the refugee centers and placed in the care of the authorites. (The information needs to be completed, there are no rules yet.)",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можуть діти з одним батьком виїхати з Румунії?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Copiii însotiti de un singur parinte pot părăsi România?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can children with only one parent leave Romania?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК. Формальності щодо дозволу другого батька потрібні лише для румунських громадян.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA. Formalitățile privind procura celui de-al doilea părinte se cer doar pentru cetățenii români.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES. Formalities concerning the authorization of the second parent are required only for Romanian citizens.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Як довго я можу залишитися в ЄС?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Cât timp pot rămâne în UE?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "How long can I stay in the EU?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "У нас досі немає європейських правил щодо цього, але зроблена пропозиція отримати право проживання на термін до 3 років.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Încă nu avem reglementări europene în acest sens, dar propunerea făcută este să fie acordat drept de ședere pe o durată de până la 3 ani.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "We still do not have European regulations on this point, but the proposal made is to have the right of residence for a period of up to 3 years.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Якщо я нелегально потрапив до Румунії і я хочу залишитися тим, чим я займаюся? для чоловіків, яким не було б дозволено перетинати кордон.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Daca am intrat ilegal în Romania și vreau să rămân ce fac? – pentru bărbații care nu ar fi avut voie să treacă granita.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "If I entered Romania illegally and I want to stay, what should I do? - for men who would not have been allowed to cross the border.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Потрібно шукати притулок, який також надається в цих ситуаціях.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Trebuie solicitat azil, care se acordă și în aceste situații.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Asylum must be sought, which is also granted in these situations.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Якщо ми нелегально проникнемо до Румунії і я хочу далі на захід/південь, що я роблю? \"для чоловіків, яким не було б дозволено перетинати кордон.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Daca am intrat ilegal în Romania și vreau să plec mai departe în vest/sud ce fac? – pt bărbații care nu ar fi avut voie să treacă granita.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "If we entered Romania illegally and I want to go further west/south what do I do? - for men who would not have been allowed to cross the border.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Перший крок - це розмістити в центрах біженців, де необхідно буде дати заяву з поясненням, що ви військовий біженець і не хочете залишатися в Румунії. Ви зобов'язані покинути територію країни протягом 15 днів.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Primul pas este plasarea în centrele de refugiați, unde va trebui dată o declarație explicând că ești refugiat de război și nu dorești să rămâi în Romania. Ești obligat să părăsești teritoriul țării în 15 zile.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "The first step is being placed in refugee centers, where a statement will have to be given explaining that you are a war refugee and do not want to stay in Romania. You are obliged to leave the territory of the country within 15 days.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Я потрапив до Румунії на машині і мені цікаво, чи моя машина з України є дійсною?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Am intrat cu mașina în România și mă întreb dacă RCA-ul meu din Ucraina este valabil?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "I got into Romania by car and I wonder if my car insurance from Ukraine is valid?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Якщо у вас є зелений папір, що покриває ЄС/Румунію, все гаразд. В іншому випадку, у вас є 24 годин на транзит Румунії без необхідності зеленої картки. Якщо ви перебуваєте в Румунії більше 24 годин, для території Румунії може бути завершено спеціальне страхування зелених карток - воно коштує близько 150 євро на місяць.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Dacă ai carte verde care acoperă UE/România, e ok. În caz contrar, ai 24 de ore să tranzitezi Romania fără a avea nevoie de carte verde. Dacă rămâi în România peste 24 de ore, se poate încheia o asigurare specială de carte verde pentru teritoriul României – costă în jur de 150 de euro pe luna.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "If you have a green paper covering the EU/Romania, it's ok. Otherwise, you have 24 hours to transit Romania without the need for a green card. If you stay in Romania for more than 24 hours, a special green card insurance can be completed for Romania's territory -- it costs around 150 euro per month.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можу я вступити до Румунії без зеленого проходу/зеленого сертифіката?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Pot intra în România fără Green Pass/certificat verde?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can I enter Romania without a Green pass/Green certificate?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Yes.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можу я залишити Румунію без зеленого проходу/зеленого сертифіката?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Pot pleca din România fără Green Pass/certificat verde?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can I leave Romania without a Green pass/Green certificate?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК, по землі - автомобіль, тренер, поїзд. Для літака, однак, він повинен бути.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA, pe cale terestră - mașină, autocar, tren. Pentru avion însă trebuie, deocamdată.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES, by land - car, coach, train. For the plane, however, you must have one.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можу я звернутися до притулку, якщо я приїду з Росії/Білорусі?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Pot cere azil dacã vin din Rusia/Belarus?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can I apply for asylum if I come from Russia/Belarus?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК, статус біженця не підлягає українській національності. Але, швидше за все, для доведення статусу будуть потрібні додаткові акти біженець війни. Деякі громадяни Білорусі мають акти, які доводять, що вони є Засланий державою Білорусь. Вони дуже корисні.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA, statutul de refugiat nu e condiționat de naționalitatea ucraineană. Dar cel mai probabil vor fi necesare acte suplimentare pentru a dovedi statutul de refugiat de război. Unii cetățeni din Belarus au acte care dovedesc că sunt exilați de statul Belarus. Acestea sunt foarte utile.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES, refugee status is not conditioned by the Ukrainian nationality. But most likely, additional acts will be needed to prove the status of war refugee. Some citizens of Belarus have acts that prove they are exiled by the State of Belarus. They are very useful.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можу я знайти роботу в Румунії?",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Îmi pot găsi un loc de muncă în România?",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can I find a job in Romania?",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК. Працювати в Румунії можна протягом 9 місяців без попередження працевлаштування, якщо у вас є довгостроковий робочий віза. Правила в курс адаптації!",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA. Puteți lucra în România timp de 9 luni fără aviz de angajare, dacă aveți o viză de lungă ședere în scop de muncă. Regulile sunt în curs de adaptare!",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES. You can work in Romania for 9 months without any notice of employment if you have a long-stay work visa. The rules are in adaptation course!",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "Чи можу я працювати з Румунії на відстані - віддалено? Я IT-ist і хочу продовжувати працювати на основі роботи для українського роботодавця/в іншому місці.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "Pot lucra din Romania în telemunca – remote? Sunt IT-ist și vreau să lucrez în continuare remote pentru angajatorul din Ucraina/din altă parte.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Can I work from Romania in the distance - remote? I work in the IT field and I want to continue working on a work-related basis for the Ukrainian employer/elsewhere.",
+        "lang": "en"
+      },
+      {
+        "type": "p",
+        "text": "ТАК. Протягом 6 місяців -- 183 днів -- робота може бути виконана без фіскальних зобов'язань перед румунською державою. Через 6 місяців необхідно зареєструватися як податковий резидент Румунії, із зобов'язанням подавати податкові декларації та сплачувати податки та внески, в умовах конвенцій подвійного оподаткування.",
+        "lang": "uk"
+      },
+      {
+        "type": "p",
+        "text": "DA. Timp de 6 luni – 183 de zile – se poate lucra remote fară obligații fiscale către statul român. După 6 luni e necesară înscrierea ca rezident fiscal al României, cu obligația de a depune declarații fiscale și de a plăti taxe și contribuții, în condițiile Convențiilor de evitare a dublei impuneri.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "YES. For 6 months work can be done without fiscal obligations to the Romanian State. After 6 months it is necessary to register yourself as a tax resident of Romania, with the obligation to submit tax declarations and pay taxes and contributions, under the conditions of double taxation conventions.",
+        "lang": "en"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 13,
+    "path": "/node/13",
+    "title": "Despre Centrul Pro Bono",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Centru Pro Bono pentru Drepturile Omului este un centru de asistență juridică gratuita dedicat persoanelor aparținând grupurilor vulnerabile, care se confruntă cu încălcări ale drepturilor fundamentale. Centrul a fost infiintat în ianuarie 2015 pentru a îmbunătăți accesul la justiție al persoanelor în situații vulnerabile sau supuse discriminarii. Centrul Pro Bono colaborează cu avocați care se implică în soluționarea cazurilor in justitie dar ofera si consultanta juridica gratuita persoanelor care se confrunta cu grave incalcari ale drepturilor omului.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Oferim servicii juridice gratuite următoarelor grupuri vulnerabile (persoane fizice):",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "femei",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "familiile cu mai mult de doi copii și familiile monoparentale",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "copiii și vârstnicii aflati în situații dificile",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "persoanele care au executat pedepse penale sau măsuri educative",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "persoanele cu dizabilități",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "victimele violenței domestice",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "victimele violenței sexuale și de gen",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "persoane de etnie roma",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "persoanele dependente de droguri și alcool",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "persoanele afectate de boli cronice sau profesionale",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "refugiații și azilanții",
+        "lang": "ro"
+      }
+    ],
+    "files": [],
+    "form": ""
+  },
+  {
+    "n": 14,
+    "path": "/proiecte/stop-violentei",
+    "title": "STOP VIOLENȚEI",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Proiectul STOP VIOLENTEI. Servicii integrate pentru victime ale violentei domestice este destinat prevenirii și combaterii violenței domestice, precum și protecției victimelor violenței domestice.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Violența domestică înseamnă orice inacțiune sau acțiune intenționată de violență fizică, sexuală, psihologică, economică, socială, spirituală sau cibernetică, care se produce în mediul familial sau domestic.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul se adreseaza in primul rand victimelor violentei domestice, inclusiv copiilor martori la violență domestică si mai apoi tuturor instituțiilor cu atribuții în prevenirea și combaterea violenței domestice, respectiv autorităților competente ale statului român, organizațiilor neguvernamentale și altor reprezentanți ai societății civile.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Activitatile proiectului propus abordeaza in mod direct egalitatea de gen si violenta de gen si cresterea capacitatii si sustenabilitatii ONG-urilor si sectorului societatii civile.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Ocrotirea și sprijinirea familiei, dezvoltarea și consolidarea solidarității familiale, bazată pe prietenie, afecțiune și întrajutorare morală și materială a membrilor familiei, constituie un obiectiv de interes național. Prevenirea și combaterea violenței domestice fac parte din politica integrată de ocrotire și sprijinire a familiei și reprezintă o importantă problemă de sănătate publică.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Obiectivele urmarite sunt:",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Diminuarea semnificativa a violentei de gen",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Infiintarea unui centru de monitorizare a victimelor violentei de gen, denumit conform nomenclatorului serviciilor sociale: Centru de consiliere pentru prevenirea si combaterea violentei in familie.",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Consiliere și asistență juridică gratuită si sprijin in litigii pentru victimele violentei de gen, în condițiile legii.",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Dezvoltare organizationala",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiectul este derulat de Asociatia pentru Respectarea Drepturilor Omului cu sprijinul financiar Active Citizens Fund Romania, program finantat de Islanda, Lichetenstein si Norvegia prin Granturile SEE 2014-2021. Continutul acestui material nu reprezinta in mod necesar pozitia necesara a Granturilor SEE si Norvegiene 2014-2021; pentru mai multe informatii accesati www.eeagrants.org.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Pentru detalii proiect, va rugam sa ne contactati: Teodora OPRISAN, e-mail: teodora.oprisan@ardom.ro, telefon: 021 796 3390.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Proiect derulat de Asociația pentru Respectarea Drepturilor Omului.",
+        "lang": "ro"
+      },
+      {
+        "type": "p",
+        "text": "Evenimente din proiect",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Lansarea proiectului STOP VIOLENTEI. Servicii integrate pentru victime ale violentei domestice",
+        "lang": "ro"
+      },
+      {
+        "type": "li",
+        "text": "Deschiderea Centrului pentru monitorizare a victimelor violentei domestice.",
+        "lang": "ro"
+      }
+    ],
+    "files": [
+      {
+        "title": "Comunicat presa 201221",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Comunicat%20presa%20201221_0.pdf"
+      },
+      {
+        "title": "comunicat de presa conferinta intermediara proiect",
+        "href": "https://ardom.ro/sites/default/files/2026-03/comunicat%20de%20presa%20conferinta%20intermediara%20proiect_0.pdf"
+      },
+      {
+        "title": "Campanie de constientizare 02",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Campanie%20de%20constientizare%2002_0.pdf"
+      },
+      {
+        "title": "Brosura Violenta in Familie",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Brosura%20Violenta%20in%20Familie_0.pdf"
+      },
+      {
+        "title": "Ghid Violenta in Familie",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Ghid%20Violenta%20in%20Familie_0.pdf"
+      },
+      {
+        "title": "Anunt intentie - Tiparituri",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Anunt%20intentie%20-%20Tiparituri_0.pdf"
+      },
+      {
+        "title": "Anunt intentie - Media",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Anunt%20intentie%20-%20Media_0.pdf"
+      },
+      {
+        "title": "Anunt intentie - inchiriere",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Anunt%20intentie%20-%20inchiriere_0.pdf"
+      },
+      {
+        "title": "Anunt intentie - Evenimente",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Anunt%20intentie%20-%20Evenimente_0.pdf"
+      },
+      {
+        "title": "Comunicat presa conferinta mai",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Comunicat%20presa%20conferinta%20mai_0.pdf"
+      },
+      {
+        "title": "Comunicat de presa ARDOM-Curierul National",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Comunicat%20de%20presa%20ARDOM-Curierul%20National_0.pdf"
+      },
+      {
+        "title": "Check list DO",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Check%20list%20DO.pdf"
+      },
+      {
+        "title": "Sumar Workshop DO",
+        "href": "https://ardom.ro/sites/default/files/2026-03/Sumar%20Workshop%20DO.pdf"
+      }
+    ],
+    "form": ""
+  }
+]

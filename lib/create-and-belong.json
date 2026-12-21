@@ -1,0 +1,508 @@
+{
+  "lead": "Un loc în care talentul nu are bariere.",
+  "photos": [
+    {
+      "id": "32323455",
+      "parts": [
+        {
+          "text": "Pictură și expresie personală — fotografie ilustrativă. ",
+          "href": ""
+        },
+        {
+          "text": "Pexels: sursă și descărcare",
+          "href": "https://www.pexels.com/photo/close-up-of-artist-hand-painting-with-brush-on-canvas-32323455/"
+        },
+        {
+          "text": ".",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "40794528",
+      "parts": [
+        {
+          "text": "Ceramică și lucru manual — fotografie ilustrativă. ",
+          "href": ""
+        },
+        {
+          "text": "Pexels: sursă și descărcare",
+          "href": "https://www.pexels.com/photo/hands-of-adults-sculpting-clay-in-artistic-workshop-40794528/"
+        },
+        {
+          "text": ".",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "id": "37042751",
+      "parts": [
+        {
+          "text": "Obiecte realizate prin tehnici artistice — fotografie ilustrativă. ",
+          "href": ""
+        },
+        {
+          "text": "Pexels: sursă și descărcare",
+          "href": "https://www.pexels.com/photo/hands-painting-ceramic-in-a-workshop-setting-37042751/"
+        },
+        {
+          "text": ".",
+          "href": ""
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "title": "",
+      "items": [
+        {
+          "type": "lead",
+          "label": "",
+          "parts": [
+            {
+              "text": "Un tablou, un vas de ceramică, o țesătură sau o lucrare de colaj pot fi forme de exprimare personală, de întâlnire cu ceilalți și de participare la viața culturală.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Prin CREATE & BELONG, ARDOM își propune să dezvolte un centru de creație artistică și incluziune socială pentru tinerii adulți. Ne dorim un atelier autentic, în care participanții să își aleagă activitățile, să lucreze alături de artiști profesioniști și să aibă acces la un mediu prietenos, adaptat, în care creativitatea și vocea fiecăruia să fie respectate.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Ce se întâmplă după vârsta de 18 ani?",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Pentru unii tineri, încheierea școlii aduce pierderea unei rutine, a unor relații sociale și a activităților care dădeau structură zilei. Accesul la formare, la locuri de muncă, la cultură și la activități de zi poate fi dificil din cauza barierelor fizice, de comunicare sau sociale. În lipsa unor alternative accesibile, riscul izolării crește, iar familiile rămân adesea principala sursă de sprijin.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "label": "≈73.600",
+          "parts": [
+            {
+              "text": "persoane cu dizabilități cu vârste între 18 și 34 de ani, estimare pentru 31 decembrie 2024",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "label": "67",
+          "parts": [
+            {
+              "text": "centre de zi pentru adulți cu dizabilități raportate la finalul anului 2025",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "data",
+          "label": "4.495",
+          "parts": [
+            {
+              "text": "beneficiari adulți ai serviciilor nerezidențiale raportate la finalul anului 2025, toate vârstele",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "La 31 decembrie 2025, European Social Network raporta 895.322 de adulți cu dizabilități în România. Datele privind serviciile de zi arată că avem nevoie de mai multe oportunități de participare în comunitate. Proiectul nostru își propune să contribuie la această schimbare printr-o alternativă creativă și accesibilă.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "label": "",
+          "parts": [
+            {
+              "text": "Estimarea tinerilor rezultă din 960.428 × (0,861% + 2,032% + 2,092% + 2,681%), pe baza distribuției oficiale pe vârste la finalul anului 2024, rotunjită. Datele ESN pentru 2025 privesc serviciile publice și private contractate; nu reprezintă inventarul tuturor inițiativelor private și nu permit calcularea gradului de acoperire pentru tineri.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "quote",
+          "label": "",
+          "parts": [
+            {
+              "text": "Dreptul de a aparține comunității nu încetează la împlinirea vârstei de 18 ani.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Un loc pentru creatori",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Ne dorim ca oamenii care intră în atelier să fie priviți ca persoane cu interese, preferințe, aspirații și abilități, nu reduși la diagnosticul lor. Unii vor dori să descopere arta pentru prima dată, alții să aprofundeze o tehnică sau să creeze lucrări proprii. Alții vor prefera o activitate de grup, o vizită la o galerie ori pur și simplu compania celorlalți. Toate aceste forme de participare au valoare.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Proiectul nu condiționează accesul de talent, productivitate sau vânzări. Atelierul nu este un loc de muncă obligatoriu și nici un substitut automat pentru servicii terapeutice sau medicale.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cui se adresează",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "În principal, tinerilor adulți cu dizabilități în vârstă de cel puțin 18 ani, inclusiv persoanelor cu dizabilități intelectuale, autiste sau cu alte nevoi de sprijin, în funcție de capacitatea serviciului. Prima etapă va avea o capacitate propusă de aproximativ 20 de participanți, cu acces flexibil, în baza preferințelor, a evaluării individuale și a condițiilor de siguranță.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Atelierele pe care dorim să le dezvoltăm",
+      "items": [
+        {
+          "type": "activity",
+          "label": "Pictură și desen",
+          "parts": [
+            {
+              "text": "Acrilic, acuarelă, pastel, desen, colaj și tehnici mixte. Un artist va ghida explorarea culorilor, materialelor și ideilor, respectând stilul personal al fiecărui creator.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "activity",
+          "label": "Ceramică și modelaj",
+          "parts": [
+            {
+              "text": "Lut, modelaj manual și decorarea unor obiecte. Etapele care implică echipamente sau temperaturi ridicate vor fi realizate numai cu supraveghere și măsuri de siguranță adecvate.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "activity",
+          "label": "Textile și design",
+          "parts": [
+            {
+              "text": "Țesut, cusut adaptat, imprimeuri, broderie, colaje textile și obiecte decorative. Instrumentele și mesele de lucru vor fi adaptate accesibilității.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "activity",
+          "label": "Hârtie și artă grafică",
+          "parts": [
+            {
+              "text": "Felicitări, agende, ilustrații, colaje, tipar manual și design, în funcție de interesul participanților. Posibilitatea explorării instrumentelor digitale accesibile.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "activity",
+          "label": "Lemn și obiecte artizanale",
+          "parts": [
+            {
+              "text": "Asamblare și decorare de obiecte din materiale pregătite în siguranță, cu echipamente adecvate și supraveghere. Activitățile se stabilesc după evaluarea riscurilor.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "activity",
+          "label": "Ateliere cu artiști invitați",
+          "parts": [
+            {
+              "text": "Pictori, ceramiști, designeri și meșteșugari vor fi invitați să împărtășească tehnici, să lucreze alături de participanți și să încurajeze propriile idei ale acestora.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "O zi în atelier",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Participanții vor putea alege între activități individuale și de grup. Programul propus include sesiuni de creație coordonate de artiști, cu aproximativ patru ore zilnice de mentorat în zilele de activitate, în funcție de disponibilitate și de planul de lucru. Personalul de sprijin va facilita comunicarea, accesul la materiale și pauzele. Activitatea se va adapta ritmului, preferințelor și nivelului de confort al fiecărei persoane.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ARDOM ART – creativitate fără bariere",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Ne propunem să organizăm expoziții, zile deschise, vizite la galerii și întâlniri cu artiști din comunitate. Dacă participanții doresc, lucrările lor pot fi prezentate publicului sau oferite spre vânzare, inclusiv prin expoziții, târguri sau colaborări cu companii. Orice expunere, reproducere sau vânzare va respecta consimțământul creatorului, drepturile de autor și condițiile transparente și echitabile privind veniturile. Nicio lucrare nu va fi comercializată fără acordul necesar.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Un atelier accesibil, cu sprijin individual",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Ne propunem un spațiu închiriat, cu mese de lucru accesibile, lumină adecvată, materiale sigure, zone de depozitare, grupuri sanitare adaptate și un loc liniștit pentru pauze. Echipa va reuni artiști, personal de sprijin și coordonatori, cu acces la specialiști atunci când este necesar. Participanții vor fi implicați în deciziile care îi privesc, utilizând metode de comunicare accesibile și sprijin în luarea deciziilor.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Modele internaționale care ne inspiră",
+      "items": [
+        {
+          "type": "li",
+          "label": "",
+          "parts": [
+            {
+              "text": "Inuti Foundation, Stockholm, Suedia",
+              "href": "https://inuti.se/in-english/"
+            },
+            {
+              "text": " – studiouri de creație și activitate artistică zilnică pentru persoane cu dizabilități intelectuale și persoane autiste.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "label": "",
+          "parts": [
+            {
+              "text": "Artstudio Vallila, Helsinki, Finlanda",
+              "href": "https://www.kettukintaiteilijamatrikkeli.fi/en/taidestudiot/artstudio-in-vallila-autism-foundation-finland/"
+            },
+            {
+              "text": " – atelier susținut de Autism Foundation Finland, cu sprijin adaptat pentru practica artistică.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "li",
+          "label": "",
+          "parts": [
+            {
+              "text": "Konstlyftet, Malmö, Suedia",
+              "href": "https://malmokonsthall.se/en/konstlyftet/"
+            },
+            {
+              "text": " – proiect artistic care conectează adulții cu dizabilități cognitive sau fizice cu instituțiile culturale și cu publicul.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Ne dorim să învățăm din organizarea acestor inițiative, din pregătirea personalului și din relația lor cu artiștii și comunitatea. Vom adapta practicile la preferințele participanților și la contextul românesc, prin schimburi de experiență și eventuale vizite de studiu.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "label": "",
+          "parts": [
+            {
+              "text": "Organizațiile menționate sunt modele de referință; parteneriatele nu sunt încă confirmate.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Impactul pe care îl urmărim",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Un program de zi în care oamenii pot stabili propriile obiective, își pot exersa autonomia, pot construi relații și își pot găsi un loc în viața culturală a comunității. Vom urmări participarea voluntară, satisfacția, accesibilitatea, proiectele artistice alese și relațiile sociale dezvoltate. Ne propunem, în măsura posibilităților, să organizăm două expoziții accesibile pe an, fără a transforma expunerea într-o obligație.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cine suntem",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Asociația pentru Respectarea Drepturilor Omului (ARDOM) activează din 2015 în sprijinul persoanelor vulnerabile, în special al femeilor și copiilor, oferind asistență juridică și psihologică. De la începutul activității, colaborăm cu direcțiile generale de asistență socială și protecția copilului (DGASPC) în gestionarea cazurilor sociale.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Experiența noastră include și proiectul ",
+              "href": ""
+            },
+            {
+              "text": "STOP VIOLENȚEI – Servicii integrate pentru victime ale violenței domestice",
+              "href": "/proiecte/stop-violentei"
+            },
+            {
+              "text": ", susținut prin Active Citizens Fund România, finanțat prin Granturile SEE 2014–2021. Dezvoltarea serviciilor pentru persoanele cu dizabilități este o continuare firească a misiunii noastre de protejare a drepturilor omului.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "De la idee la realitate",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Proiectul este în dezvoltare. Următoarele etape sunt consultarea tinerilor și familiilor, identificarea partenerilor și a unui spațiu accesibil, recrutarea artiștilor și a personalului, pregătirea metodologiei și obținerea aprobărilor, acreditărilor și licențelor aplicabile. Centrul nu este încă deschis. Începerea activității este condiționată de asigurarea resurselor și a condițiilor legale și operaționale.",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hai să construim o comunitate în jurul artei",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Invităm artiștii, galeriile, școlile de artă, organizațiile internaționale, companiile și voluntarii să se alăture inițiativei. Ne puteți sprijini prin mentorat, schimb de experiență, materiale și echipamente, găzduirea de expoziții sau susținerea pe termen lung a atelierului. Dacă ești un tânăr interesat ori un membru al familiei, ne poți scrie despre activitățile pe care ți le-ai dori, fără să transmiți documente medicale sau alte date sensibile.",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Contactează ARDOM pentru a te implica →",
+              "href": "mailto:contact@ardom.ro?subject=CREATE%20%26%20BELONG%20-%20Implicare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Surse și imagini",
+      "items": [
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Documentație publicată de Senatul României, date la 31.12.2024, pp. 5 și 8 ale raportului (paginile 11 și 14 ale PDF-ului)",
+              "href": "https://www.senat.ro/PAGINI/Consiliu_monitorizare/Martie_2025/presedinte/completare-Botnariu-presedinte-1-apr-fara-date.pdf"
+            },
+            {
+              "text": " · ",
+              "href": ""
+            },
+            {
+              "text": "European Social Network – Social Services Index 2026, România",
+              "href": "https://www.esn-eu.org/social-services-index/2026/romania"
+            },
+            {
+              "text": ".",
+              "href": ""
+            }
+          ]
+        },
+        {
+          "type": "p",
+          "label": "",
+          "parts": [
+            {
+              "text": "Fotografiile sunt ilustrative, provenite din Pexels, și nu prezintă participanți ARDOM sau spații deja funcționale. ",
+              "href": ""
+            },
+            {
+              "text": "Condițiile de utilizare Pexels",
+              "href": "https://www.pexels.com/legal-pages/license/"
+            },
+            {
+              "text": ".",
+              "href": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

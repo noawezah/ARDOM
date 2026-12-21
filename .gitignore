@@ -1,0 +1,17 @@
+.next/
+node_modules/
+.study/
+*.tsbuildinfo
+.env*
+!.env.example
+next-env.d.ts
+.vercel/
+npm-debug.log*
+
+# Local research, draft concepts and preview exports
+/brief-ro.md
+/inventory.md
+/concept.html
+/concepts/
+/preview.png
+/previews/

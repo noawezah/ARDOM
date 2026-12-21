@@ -1,0 +1,169 @@
+.print-brief {
+  display: none;
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  body:has(.print-brief) {
+    background: var(--cream);
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  body:has(.print-brief) :is(.site-header, footer, .skip, dialog),
+  .story:has(.print-brief) > :not(.print-brief) {
+    display: none !important;
+  }
+  .print-brief {
+    width: 210mm;
+    height: 296.5mm;
+    display: flex;
+    flex-direction: column;
+    background: var(--cream);
+    padding: 0 15mm;
+    font: 500 10.6pt/1.48 var(--sans);
+    color: var(--ink);
+  }
+  .sheet-head,
+  .sheet-foot,
+  .sheet-intro,
+  .sheet-need,
+  .sheet-contact {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .sheet-head {
+    height: 26mm;
+    text-align: right;
+    font-size: 8.8pt;
+    color: var(--muted);
+  }
+  .sheet-head .wordmark {
+    font-size: 23pt;
+    color: var(--ink);
+  }
+  .sheet-photo {
+    background: var(--berry) url("/photos/roata.jpg") right center/64% auto
+      no-repeat;
+    min-height: 75mm;
+    overflow: hidden;
+    border-radius: 6mm;
+    display: flex;
+  }
+  .sheet-photo > div {
+    background: var(--berry);
+    border-radius: 0 22% 32% 0/0 60% 48% 0;
+    width: 51%;
+    padding: 8mm 9mm;
+    color: var(--cream);
+  }
+  .print-brief .eyebrow {
+    font-size: 8pt;
+    letter-spacing: 0.11em;
+  }
+  .sheet-photo .eyebrow {
+    color: var(--cream);
+    gap: 2mm;
+  }
+  .sheet-photo .eyebrow svg {
+    width: 6mm;
+    height: 6mm;
+    color: var(--gold);
+  }
+  .sheet-photo h1 {
+    font-size: 40pt;
+    line-height: 0.98;
+    margin: 4mm 0 3mm;
+  }
+  .sheet-photo em,
+  .sheet-contact em {
+    color: var(--gold);
+  }
+  .sheet-photo p {
+    font-size: 11.2pt;
+    max-width: 57mm;
+  }
+  .sheet-intro {
+    padding: 9mm 0;
+    align-items: flex-start;
+  }
+  .print-brief p {
+    margin-top: 0;
+  }
+  .print-brief h2 {
+    font-size: 21pt;
+  }
+  .sheet-intro h2 {
+    font-size: 26pt;
+    max-width: 65mm;
+    margin-top: 3mm;
+  }
+  .sheet-intro em,
+  .sheet-body em {
+    color: var(--berry);
+  }
+  .sheet-intro > p,
+  .sheet-need > p {
+    width: 56%;
+  }
+  .sheet-body h2 {
+    margin-bottom: 5mm;
+  }
+  .sheet-need {
+    border-top: 1px solid var(--line);
+    padding: 3mm 0;
+  }
+  .sheet-need h3 {
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+    font: 750 10.6pt/1.35 var(--sans);
+    letter-spacing: -0.02em;
+    width: 40%;
+  }
+  .sheet-need .star {
+    width: 4mm;
+    color: var(--berry);
+  }
+  .sheet-need p {
+    font-size: 10pt;
+  }
+  .print-brief .sheet-status {
+    font-size: 9.5pt;
+    max-width: 100%;
+    margin: 4mm 0 5mm;
+    padding: 4mm 5mm;
+    background: var(--sage);
+    border-radius: 3mm;
+  }
+  .sheet-contact {
+    background: var(--pine);
+    color: var(--cream);
+    border-radius: 5mm;
+    padding: 6mm 8mm;
+    margin-top: auto;
+  }
+  .sheet-contact h2 {
+    max-width: 72mm;
+    font-size: 21pt;
+    text-wrap: pretty;
+  }
+  .sheet-contact > div {
+    width: 56%;
+    font-size: 10pt;
+  }
+  .sheet-contact a {
+    color: var(--gold);
+    font-size: 12pt;
+    font-weight: 800;
+    display: inline-block;
+    margin-top: 2mm;
+  }
+  .sheet-foot {
+    font-size: 8.5pt;
+    color: var(--muted);
+    height: 16mm;
+  }
+}
