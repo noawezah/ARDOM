@@ -1,5 +1,5 @@
 import { ArrowUpRight, Download, Plus } from "lucide-react";
-import { companyBriefUrl, type Project } from "@/lib/projects";
+import { companyBriefUrl, projects, type Project } from "@/lib/projects";
 import { Table, Underline, More } from "./craft";
 import { SupportButton } from "./support";
 import Gallery from "./gallery";
@@ -88,19 +88,9 @@ export function ProjectBody({
       <Table rabbit={grow}>
         <p className="overline">{project.name} · Proiect în dezvoltare</p>
         <h1>
-          {grow ? (
-            <>
-              Facem loc
-              <br />
-              pentru <Underline>joacă.</Underline>
-            </>
-          ) : (
-            <>
-              Creează și
-              <br />
-              <Underline>aparține.</Underline>
-            </>
-          )}
+          Facem loc
+          <br />
+          pentru <Underline>{grow ? "joacă." : "artă."}</Underline>
         </h1>
         <p className="cover-intro">{brief.lead}</p>
         {actions}
@@ -118,7 +108,7 @@ export function ProjectBody({
         <div className="shell split">
           <div>
             <p className="eyebrow">{project.category} · Căutăm parteneri</p>
-            <h2>{grow ? project.title : project.name}</h2>
+            <h2>{project.name}</h2>
             <p>{project.pilot}</p>
             <p>{project.status}</p>
           </div>
@@ -198,7 +188,7 @@ export function ProjectBody({
         </div>
       </div>
       <div className="shell closing">
-        <h2>{grow ? "Create & Belong" : "Grow Together"}</h2>
+        <h2>{projects[grow ? "create-and-belong" : "grow-together"].name}</h2>
         <a
           href={
             grow ? "/proiecte/create-and-belong" : "/proiecte/grow-together"

@@ -53,7 +53,7 @@ export function SupportButton({
       aria-haspopup="dialog"
     >
       {personal && <Heart size={19} strokeWidth={2} aria-hidden />}
-      {children ?? (personal ? "Donează" : "Sponsorizează cu firma")}
+      {children ?? (personal ? "Donează" : "Sponsorizează")}
       {!personal && <ArrowUpRight size={20} aria-hidden />}
     </button>
   );
@@ -160,12 +160,17 @@ export function SupportProvider({ children }: { children: ReactNode }) {
             >
               {projectList.map((item) => (
                 <option key={item.id} value={item.id}>
-                  {item.name}
+                  {item.id === "create-and-belong"
+                    ? "Ateliere Respiro"
+                    : item.name}
                 </option>
               ))}
             </select>
           </label>
-          <p className="field-hint">{project.category} · În dezvoltare</p>
+          <p className="field-hint">
+            {id === "create-and-belong" ? project.name : project.category} · În
+            dezvoltare
+          </p>
           {company && (
             <label className="field">
               Ce ați dori să susțineți?

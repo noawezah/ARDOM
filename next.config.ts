@@ -8,6 +8,11 @@ const config: NextConfig = {
   images: { deviceSizes: [360, 480, 640, 750, 900, 1080, 1280, 1536, 1800] },
   async redirects() {
     return [
+      {
+        source: "/output/pdf/ARDOM-Grow-Together.pdf",
+        destination: "/output/pdf/ARDOM-Centru-de-zi-Respiro.pdf",
+        permanent: true,
+      },
       ...archive
         .filter((page) => page.path !== "/node/" + page.n)
         .map((page) => ({

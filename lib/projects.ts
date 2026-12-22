@@ -1,5 +1,5 @@
 export const contact = "contact@ardom.ro";
-export const companyBriefUrl = "/output/pdf/ARDOM-Grow-Together.pdf";
+export const companyBriefUrl = "/output/pdf/ARDOM-Centru-de-zi-Respiro.pdf";
 
 export const photos = {
   roata: {
@@ -34,7 +34,6 @@ export const featured: ProjectId = "grow-together";
 export type Project = {
   id: ProjectId;
   name: string;
-  title: string;
   category: string;
   summary: string;
   pilot: string;
@@ -45,8 +44,7 @@ export type Project = {
 export const projects: Record<ProjectId, Project> = {
   "grow-together": {
     id: "grow-together",
-    name: "Grow Together",
-    title: "Creștem împreună",
+    name: "Centru de zi Respiro",
     category: "Centru de zi pentru copii",
     summary:
       "Un centru de zi unde copiii să învețe prin joc, să lege prietenii și să primească sprijin în ritmul lor.",
@@ -63,8 +61,7 @@ export const projects: Record<ProjectId, Project> = {
   },
   "create-and-belong": {
     id: "create-and-belong",
-    name: "Create & Belong",
-    title: "Creează și aparține",
+    name: "Ateliere Respiro pentru tineri cu nevoi speciale",
     category: "Atelier de artă pentru adulți",
     summary:
       "Un atelier accesibil în care tinerii adulți să lucreze alături de artiști, de la primele schițe la expoziții.",

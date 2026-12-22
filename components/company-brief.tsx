@@ -15,7 +15,6 @@ export function CompanyBrief() {
       <div className="sheet-head">
         <span className="wordmark">
           <Mark />
-          ardom
         </span>
         <span>
           Asociația pentru Respectarea Drepturilor Omului
@@ -30,9 +29,9 @@ export function CompanyBrief() {
             Campania de Crăciun
           </span>
           <h1>
-            Grow
+            Centru de zi
             <br />
-            <em>Together</em>
+            <em>Respiro</em>
           </h1>
           <p>Un centru de zi pentru joacă, învățare și prietenie</p>
         </div>
@@ -41,7 +40,7 @@ export function CompanyBrief() {
         <div>
           <span className="eyebrow">Proiect în dezvoltare</span>
           <h2>
-            Creștem <em>împreună.</em>
+            Facem loc <em>pentru joacă.</em>
           </h2>
         </div>
         <p>
@@ -82,7 +81,10 @@ export function CompanyBrief() {
           </p>
           <a
             href={
-              "mailto:" + contact + "?subject=Sponsorizare%20Grow%20Together"
+              "mailto:" +
+              contact +
+              "?subject=Sponsorizare%20" +
+              encodeURIComponent(project.name)
             }
           >
             {contact} ↗

@@ -23,9 +23,11 @@
   padding-bottom: 0.12em;
 }
 .mark {
-  width: 0.9em;
-  height: 0.9em;
-  transform: translateY(0.055em) rotate(-13deg);
+  width: 3.45em;
+  height: auto;
+}
+footer .mark {
+  filter: brightness(0) invert(1);
 }
 .bar .wordmark {
   margin-right: auto;

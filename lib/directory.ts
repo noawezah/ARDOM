@@ -1,3 +1,5 @@
+import { projects } from "./projects";
+
 export const association = "Asociația pentru Respectarea Drepturilor Omului";
 export const pro = "/proiecte/centru-pro-bono";
 export const stop = "/proiecte/stop-violentei";
@@ -17,8 +19,8 @@ export const primary = [
   ["/form/contact", "Contact"],
 ];
 export const upcoming = [
-  [grow, "Grow Together", "Centru de zi pentru copii"],
-  [create, "Create & Belong", "Atelier de artă pentru tineri adulți"],
+  [grow, projects["grow-together"].name, "Centru de zi pentru copii"],
+  [create, projects["create-and-belong"].name, "Atelier de artă pentru tineri adulți"],
 ];
 export const established = [
   [

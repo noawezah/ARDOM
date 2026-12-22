@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { association, legal } from "@/lib/directory";
-import { contact } from "@/lib/projects";
+import { contact, projects } from "@/lib/projects";
 import { SupportButton } from "./support";
 const email = <a href={"mailto:" + contact}>{contact}</a>;
 const privacy = (
@@ -122,7 +122,8 @@ const content = [
     </p>
     <h2>Proiecte în pregătire</h2>
     <p>
-      Grow Together și Create &amp; Belong sunt în dezvoltare. Nu sunt deschise
+      „{projects["grow-together"].name}” și „
+      {projects["create-and-belong"].name}” sunt în dezvoltare. Nu sunt deschise
       înscrierile. Un mesaj de interes nu creează un contract sau o obligație de
       plată. <Link href="/donatii">Cum poți susține proiectele</Link>.
     </p>

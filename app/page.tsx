@@ -10,7 +10,7 @@ import {
   pro,
   grow,
 } from "@/lib/directory";
-import { contact } from "@/lib/projects";
+import { contact, featured, projects } from "@/lib/projects";
 import Link from "next/link";
 import Image from "next/image";
 const areas = [
@@ -141,7 +141,7 @@ export default function Home() {
             unoptimized
           />
           <div>
-            <p className="eyebrow">Crăciun 2026 · Grow Together</p>
+            <p className="eyebrow">Crăciun 2026 · {projects[featured].name}</p>
             <h2>Facem loc pentru joacă.</h2>
             <p>
               Ajută-ne să pregătim un centru de zi unde copiii să se joace, să

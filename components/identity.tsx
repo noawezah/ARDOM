@@ -1,20 +1,17 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function Mark() {
   return (
-    <svg className="mark" viewBox="0 0 64 64" aria-hidden="true">
-      {[0, 72, 144, 216, 288].map((a) => (
-        <ellipse
-          key={a}
-          cx="32"
-          cy="17"
-          rx="12.8"
-          ry="17"
-          transform={"rotate(" + a + " 32 32)"}
-          fill="currentColor"
-        />
-      ))}
-    </svg>
+    <Image
+      className="mark"
+      src="/ardom-sprijin.svg"
+      width={4195}
+      height={1100}
+      alt="ARDOM"
+      unoptimized
+      loading="eager"
+    />
   );
 }
 
@@ -22,7 +19,6 @@ export function Wordmark() {
   return (
     <Link className="wordmark" href="/" aria-label="ARDOM, pagina principală">
       <Mark />
-      ardom
     </Link>
   );
 }
