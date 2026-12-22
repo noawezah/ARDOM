@@ -201,7 +201,8 @@ export function SupportProvider({ children }: { children: ReactNode }) {
               ? "Solicită bugetul și pașii pentru sponsorizare."
               : "Solicită detaliile pentru donație."}{" "}
             Poți edita mesajul în aplicația de e-mail înainte de trimitere. Nu
-            se face nicio plată pe site.{" "}
+            se face nicio plată pe site. Nu trimite date de card sau acte
+            personale.{" "}
             <a
               className="archive-link"
               href="/confidentialitate"

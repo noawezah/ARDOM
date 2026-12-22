@@ -13,20 +13,34 @@ const content = [
       datelor pentru acest site. Pentru întrebări privind datele tale, scrie la{" "}
       {email}.
     </p>
-    <h2>Ce date folosim și de ce</h2>
+    <p>
+      Această informare privește versiunea găzduită pe Vercel. Pe{" "}
+      <a href="https://ardom.ro/" rel="noreferrer">
+        ardom.ro
+      </a>
+      , formularul de contact și chestionarele funcționează diferit.
+    </p>
+    <h2>Vizitarea site-ului</h2>
     <p>
       Când vizitezi site-ul, serverul primește adresa IP, ora cererii, pagina
       solicitată și informații tehnice despre browser. Scopul este afișarea
-      paginilor, diagnosticarea erorilor și protejarea serviciului. Temeiul
-      propus este interesul legitim de a menține site-ul funcțional și sigur
-      (art. 6 alin. 1 lit. f RGPD).
+      paginilor, diagnosticarea erorilor și protejarea serviciului. Interesul
+      legitim urmărit este menținerea unui site funcțional și sigur (art. 6
+      alin. 1 lit. f RGPD).
     </p>
     <p>
-      Când alegi să ne scrii, primești un mesaj editabil în aplicația ta de
-      e-mail. ARDOM primește adresa, numele și informațiile incluse în mesaj
-      numai dacă îl trimiți. Folosim aceste date pentru a răspunde solicitării
-      tale și pentru a discuta despre proiecte, voluntariat sau parteneriate, în
-      baza interesului legitim de a răspunde corespondenței.
+      Căutarea se face în browser. Nu trece nume, date de sănătate sau detalii
+      despre un caz în adresa unei pagini.
+    </p>
+    <h2 id="mesaje">Mesaje, voluntariat și sprijin</h2>
+    <p>
+      Formularul pregătește mesajul pe dispozitiv. Când deschizi aplicația de
+      e-mail, aceasta poate salva o ciornă. ARDOM primește adresa expeditorului
+      și ce ai inclus în mesaj numai dacă îl trimiți. Numele și o altă adresă de
+      răspuns sunt opționale. Folosim datele pentru a răspunde solicitării tale
+      și pentru a discuta despre proiecte, voluntariat sau parteneriate, în baza
+      interesului legitim de a gestiona corespondența primită (art. 6 alin. 1
+      lit. f RGPD).
     </p>
     <p>
       Dacă ne ceri să pregătim un contract la care vei fi parte, folosim datele
@@ -36,9 +50,25 @@ const content = [
       răspuns ca să te putem contacta.
     </p>
     <p>
-      Nu trimite dosare medicale, acte de identitate sau date despre copii prin
-      mesajul inițial. Site-ul nu procesează plăți și nu folosește profilare ori
+      Nu trimite dosare medicale, acte de identitate sau date despre copii ori
+      victime prin mesajul inițial. Cere întâi o modalitate sigură de
+      comunicare. Site-ul nu procesează plăți și nu folosește profilare ori
       decizii automate.
+    </p>
+    <h2 id="chestionare">Chestionare și linkuri externe</h2>
+    <p>
+      Chestionarele din arhivă se deschid separat, în Microsoft Forms, numai
+      când urmezi linkul. Microsoft primește date tehnice la accesare.
+      Răspunsurile trimise ajung la organizatorul indicat în formular.
+      Participarea este opțională. Dacă nu sunt clare scopul sau condițiile de
+      folosire a răspunsurilor, cere detalii la {email} înainte de a răspunde.{" "}
+      <a
+        href="https://privacy.microsoft.com/ro-ro/privacystatement"
+        rel="noreferrer"
+      >
+        Politica Microsoft
+      </a>
+      .
     </p>
     <h2>Acces și păstrare</h2>
     <p>
@@ -48,59 +78,78 @@ const content = [
       prevăzute de lege.
     </p>
     <p>
-      Criteriile de păstrare sunt timpul necesar răspunsului și urmăririi
-      solicitării, soluționarea eventualelor litigii și termenele impuse de
-      lege. Pentru jurnalele tehnice contează perioada necesară depistării și
-      investigării incidentelor.
+      Pentru corespondență, perioada de păstrare depinde de timpul necesar
+      răspunsului și soluționării solicitării. Pentru documente contractuale
+      contează durata contractului, termenele obligatorii de arhivare și
+      apărarea drepturilor în caz de litigiu. Pentru jurnalele tehnice contează
+      timpul necesar depistării și investigării incidentelor.
     </p>
     <p>
-      Chestionarele și resursele externe se deschid la alegerea ta. Consultă
-      informările serviciilor respective înainte de a introduce date.{" "}
-      <Link href="/cookies">Cum funcționează cookie-urile</Link>.
+      Găzduirea prin Vercel poate implica prelucrarea datelor tehnice în afara
+      Spațiului Economic European, inclusiv în SUA. Vercel descrie mecanismele
+      folosite pentru transferuri în{" "}
+      <a href="https://vercel.com/legal/privacy-notice" rel="noreferrer">
+        informarea sa
+      </a>
+      . Poți cere la {email} detalii despre destinații și o copie a garanțiilor
+      aplicabile. <Link href="/cookies">Cum funcționează cookie-urile</Link>.
     </p>
     <h2 id="drepturi">Drepturile tale</h2>
     <p>
       Poți solicita acces la date, rectificare, ștergere, restricționarea
       prelucrării și, când sunt îndeplinite condițiile legale, portabilitate. Te
-      poți opune prelucrării bazate pe interes legitim. Când prelucrarea se
-      bazează pe consimțământ, îl poți retrage pentru viitor.
+      poți adresa instanței. Când prelucrarea se bazează pe consimțământ, îl
+      poți retrage oricând, fără a afecta legalitatea prelucrării anterioare.
+    </p>
+    <p className="notice">
+      <strong>Dreptul la opoziție.</strong> Din motive legate de situația ta, te
+      poți opune oricând prelucrării bazate pe interes legitim. Scrie la {email}
+      .
     </p>
     <p>
-      Trimite cererea la {email}. Ai dreptul de a depune o plângere la{" "}
+      Trimite cererea la {email}. Termenul obișnuit de răspuns este de o lună de
+      la primire. În funcție de complexitate și de numărul cererilor, se poate
+      prelungi cu cel mult două luni. În acest caz trebuie să primești în prima
+      lună o informare despre prelungire și motive. Ai dreptul de a depune o
+      plângere la{" "}
       <a href="https://www.dataprotection.ro/index.jsp?lang=ro&page=Transmiterea_plangerilor_catre_ANSPDCP">
         Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter
         Personal
-      </a>{" "}
-      și de a te adresa instanței. Consultă{" "}
+      </a>
+      . Consultă{" "}
       <a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=ro">
         Regulamentul (UE) 2016/679
       </a>
       .
     </p>
-    <p className="notice">
-      Versiune de lucru pentru previzualizare. Înainte de publicare, ARDOM va
-      verifica temeiurile prelucrării, datele operatorului, furnizorii,
-      perioadele efective de păstrare și eventualele transferuri în afara
-      Spațiului Economic European și garanțiile aplicabile.
-    </p>
   </>,
   <>
     <p className="lead">
-      Această versiune a site-ului nu setează cookie-uri de publicitate, analiză
-      sau personalizare. Nu include pixeli de urmărire.
+      Această versiune a site-ului nu folosește cookie-uri de publicitate,
+      analiză sau personalizare. Nu există servicii opționale activate în
+      fundal.
     </p>
     <h2>Ce rămâne în browser</h2>
     <p>
       Un cookie este un mic fișier pe care un site îl poate salva în browser.
       Meniul, căutarea și opțiunile din dialogul de sprijin funcționează fără a
-      salva alegerile tale în cookie-uri. Imaginile și fonturile sunt servite
-      local și pot fi păstrate în memoria cache a browserului.
+      salva alegerile tale în cookie-uri, localStorage sau sessionStorage.
+      Imaginile și fonturile sunt servite local și pot fi păstrate în memoria
+      cache a browserului.
+    </p>
+    <p>
+      Poți goli câmpurile de contact înainte să părăsești pagina. Browserul sau
+      aplicația de e-mail pot păstra separat istoricul, informațiile de
+      completare automată ori ciornele. Le poți șterge din aplicația respectivă.
     </p>
     <h2>Site-uri externe</h2>
     <p>
       Chestionarele Microsoft Forms, sursele documentare și alte pagini externe
       au reguli proprii. Site-ul nu încarcă formularele Microsoft în fundal.
-      Serviciul extern este accesat când urmezi linkul.
+      Serviciul extern este accesat când urmezi linkul. Atunci operatorul său
+      poate primi adresa IP și informații despre dispozitiv și poate utiliza
+      cookie-uri.{" "}
+      <a href="/confidentialitate#chestionare">Detalii despre chestionare</a>.
     </p>
     <h2>Opțiunile tale</h2>
     <p>

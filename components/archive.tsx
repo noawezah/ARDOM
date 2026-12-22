@@ -85,11 +85,20 @@ export function ArchivePage({ page }: { page: Page }) {
           <>
             <h2>Chestionar în Microsoft Forms</h2>
             <p>
-              Formularul se deschide pe site-ul Microsoft. Înainte de a trimite
-              date, verifică scopul chestionarului și informațiile despre
-              confidențialitate de acolo.
+              Doar dacă urmezi linkul, browserul contactează Microsoft Forms.
+              Microsoft primește adresa IP și informații despre browser și poate
+              folosi cookie-uri. Verifică scopul și organizatorul înainte să
+              răspunzi. Evită datele care te pot identifica pe tine sau pe alte
+              persoane.{" "}
+              <a href="/confidentialitate#chestionare">Despre chestionare</a> ·{" "}
+              <a
+                rel="noreferrer"
+                href="https://privacy.microsoft.com/ro-ro/privacystatement"
+              >
+                Politica Microsoft
+              </a>
             </p>
-            <a className="button mt-6" href={form}>
+            <a className="button mt-6" href={form} rel="noreferrer">
               Deschide chestionarul <ArrowUpRight size={18} />
             </a>
           </>

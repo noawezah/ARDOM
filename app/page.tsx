@@ -162,6 +162,9 @@ export default function Home() {
             Poți susține misiunea ARDOM prin timp, experiență, competențe și
             parteneriate.
           </p>
+          <Link className="text-link" href="/confidentialitate#mesaje">
+            Cum folosim mesajele
+          </Link>
         </div>
         <div>
           <h3>Oferă din timpul și experiența ta</h3>

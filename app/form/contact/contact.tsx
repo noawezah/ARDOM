@@ -8,18 +8,23 @@ export default function Contact() {
   const [draft, setDraft] = useState("");
   return (
     <form
-      autoComplete="on"
+      autoComplete="off"
+      onReset={(e) => {
+        setDraft("");
+        e.currentTarget.querySelector("textarea")?.setCustomValidity("");
+      }}
       className="contact-form"
       onChange={() => setDraft("")}
       onSubmit={(e) => {
         e.preventDefault();
         const form = new FormData(e.currentTarget);
-        const name = form.get("name"),
-          email = form.get("email"),
+        const name = String(form.get("name")).trim(),
+          email = String(form.get("email")).trim(),
           subject = String(form.get("subject")).trim(),
-          body =
-            String(form.get("message")).trim() + "\n\n" + name + "\n" + email;
-        if (!subject || !String(form.get("message")).trim()) return;
+          message = String(form.get("message")).trim();
+        if (!subject || !message) return;
+        const signature = [name, email].filter(Boolean).join("\n");
+        const body = signature ? message + "\n\n" + signature : message;
         setDraft(subject + "\n\n" + body);
         window.location.href =
           "mailto:" +
@@ -31,37 +36,35 @@ export default function Contact() {
       }}
     >
       <h2>Scrie echipei</h2>
-      <fieldset disabled={!ready}>
+      <p className="note" id="contact-privacy">
+        Pregătești un e-mail pe dispozitivul tău. ARDOM primește mesajul și
+        adresa expeditorului doar dacă îl trimiți din aplicația de e-mail. Nu
+        include date medicale, acte, informații despre copii sau detalii care
+        pot identifica o victimă.{" "}
+        <a className="archive-link" href="/confidentialitate#mesaje">
+          Cum folosim mesajele
+        </a>
+      </p>
+      <fieldset disabled={!ready} aria-describedby="contact-privacy">
         <legend className="sr-only">Pregătește un e-mail</legend>
         <label className="field">
-          Nume
-          <input
-            name="name"
-            autoComplete="name"
-            required
-            maxLength={100}
-            pattern=".*\S.*"
-          />
+          Nume (opțional)
+          <input name="name" autoComplete="off" maxLength={100} />
         </label>
         <label className="field">
-          E-mail pentru răspuns
-          <input
-            name="email"
-            autoComplete="email"
-            type="email"
-            required
-            maxLength={120}
-          />
+          Alt e-mail pentru răspuns (opțional)
+          <input name="email" autoComplete="off" type="email" maxLength={120} />
         </label>
         <label className="field">
-          Subiect
+          Subiect (obligatoriu)
           <input name="subject" required maxLength={96} pattern=".*\S.*" />
         </label>
         <label className="field">
-          Mesaj
+          Mesaj (obligatoriu)
           <textarea
             name="message"
             rows={5}
+            spellCheck={false}
             required
             maxLength={900}
             onChange={(e) =>
@@ -73,17 +76,15 @@ export default function Contact() {
             }
           />
         </label>
-        <p className="note">
-          Nu include date medicale sau documente personale. Câmpurile pregătesc
-          un mesaj local. Vei decide dacă îl trimiți din aplicația ta de e-mail.{" "}
-          <a className="archive-link" href="/confidentialitate">
-            Confidențialitate și GDPR
-          </a>
-        </p>
-        <button className="button mt-5">
-          <Mail size={18} />
-          Deschide e-mailul
-        </button>
+        <div className="actions">
+          <button className="button">
+            <Mail size={18} />
+            Deschide e-mailul
+          </button>
+          <button type="reset" className="text-link">
+            Golește câmpurile
+          </button>
+        </div>
       </fieldset>
       {draft && (
         <div role="status">

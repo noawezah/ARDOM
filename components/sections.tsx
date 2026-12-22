@@ -169,6 +169,10 @@ export function ProjectBody({
           <section id="implicare">
             <h2>{contact.title}</h2>
             <Items items={contact.items} />
+            <p className="note">
+              Nu trimite date despre copii sau documente medicale.{" "}
+              <a href="/confidentialitate#mesaje">Cum folosim mesajele</a>
+            </p>
             {actions}
           </section>
           <section id="surse">
