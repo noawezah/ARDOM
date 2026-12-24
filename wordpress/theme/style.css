@@ -1,0 +1,24 @@
+/*
+Theme Name: ARDOM · Facem loc pentru joacă
+Description: Site-ul asociației ARDOM, cu pagini în română și secțiuni editabile. După activare, deschide Aspect → ARDOM.
+Version: 1.0.0
+Author: noawezah
+Text Domain: ardom
+Requires at least: 6.6
+Requires PHP: 8.1
+License: GPL-2.0-or-later
+*/
+[hidden] {display:none!important}
+.admin-bar .site-header {top:32px}
+@media (max-width:782px){.admin-bar .site-header {top:46px}}
+@media (max-width:600px){.admin-bar .site-header {top:0}}
+.menu-toggle[aria-expanded=true] svg {display:none}
+.menu-toggle[aria-expanded=true]::after {content:"×";font-size:30px}
+#phone-menu a{display:flex}
+#phone-menu .button{display:none}
+.ardom-extra{padding-block:36px}
+.ardom-extra p + p {margin-block-start:1em}
+.ardom-extra a {text-decoration:underline}
+.ardom-extra img {height:auto}
+.ardom-extra ul {list-style:disc;padding-inline-start:1.4em}
+.ardom-extra ol {list-style:decimal;padding-inline-start:1.4em}

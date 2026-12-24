@@ -1,0 +1,151 @@
+{
+  "framework": null,
+  "outputDirectory": "wordpress/vercel/public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'none'; object-src 'none'; frame-ancestors 'none'; frame-src 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/acasa",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/node/15",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/node/16",
+      "destination": "/proiecte/grow-together",
+      "permanent": true
+    },
+    {
+      "source": "/node/17",
+      "destination": "/proiecte/create-and-belong",
+      "permanent": true
+    },
+    {
+      "source": "/node/18",
+      "destination": "/confidentialitate",
+      "permanent": true
+    },
+    {
+      "source": "/node",
+      "destination": "/proiecte",
+      "permanent": true
+    },
+    {
+      "source": "/violenta-domestica",
+      "destination": "/combatere-violenta-domestica",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/form/contact",
+      "permanent": true
+    },
+    {
+      "source": "/node/2",
+      "destination": "/proiecte/centru-pro-bono",
+      "permanent": true
+    },
+    {
+      "source": "/node/3",
+      "destination": "/despre",
+      "permanent": true
+    },
+    {
+      "source": "/node/4",
+      "destination": "/proiecte",
+      "permanent": true
+    },
+    {
+      "source": "/node/5",
+      "destination": "/proiecte/stop-violentei/chestionar-drepturile-omului",
+      "permanent": true
+    },
+    {
+      "source": "/node/6",
+      "destination": "/proiecte/stop-violentei/chestionar-debut",
+      "permanent": true
+    },
+    {
+      "source": "/node/7",
+      "destination": "/proiecte/stop-violentei/chestionar-impact",
+      "permanent": true
+    },
+    {
+      "source": "/node/8",
+      "destination": "/egalitatea-de-sanse",
+      "permanent": true
+    },
+    {
+      "source": "/node/9",
+      "destination": "/fara-violenta",
+      "permanent": true
+    },
+    {
+      "source": "/node/10",
+      "destination": "/combatere-violenta-domestica",
+      "permanent": true
+    },
+    {
+      "source": "/node/11",
+      "destination": "/ucraina",
+      "permanent": true
+    },
+    {
+      "source": "/node/12",
+      "destination": "/ucraina/intrebari-si-raspunsuri",
+      "permanent": true
+    },
+    {
+      "source": "/node/14",
+      "destination": "/proiecte/stop-violentei",
+      "permanent": true
+    },
+    {
+      "source": "/output/pdf/ARDOM-Grow-Together.pdf",
+      "destination": "/files/assets/output/pdf/ARDOM-Centru-de-zi-Respiro.pdf",
+      "permanent": true
+    },
+    {
+      "source": "/output/pdf/ARDOM-Centru-de-zi-Respiro.pdf",
+      "destination": "/files/assets/output/pdf/ARDOM-Centru-de-zi-Respiro.pdf",
+      "permanent": true
+    }
+  ],
+  "buildCommand": "",
+  "installCommand": ""
+}
